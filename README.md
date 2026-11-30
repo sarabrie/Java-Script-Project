@@ -11,6 +11,9 @@ A browser implementation of the 2048 sliding-tile game in plain JavaScript, with
 
 The menu shows several games; only 2048 is playable.
 
+## Team
+Built by Sara Breisch and Racheli Salikov.
+
 ## Tech stack
 JavaScript · HTML · CSS (no frameworks)
 
